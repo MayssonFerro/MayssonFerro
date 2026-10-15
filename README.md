@@ -9,10 +9,10 @@
 <div align="center">
   
   <!-- Resumo de Atividades -->
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=MayssonFerro&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=MayssonFerro&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub stats" />
   
   <!-- Linguagens Mais Utilizadas -->
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=MayssonFerro&layout=compact&theme=tokyonight" alt="Top Langs" />
+  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MayssonFerro&layout=compact&theme=tokyonight" alt="Top Langs" />
 
 </div>
 
@@ -30,7 +30,7 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   
-  <br><base>
+  <br>
 
   <!-- Frontend -->
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
