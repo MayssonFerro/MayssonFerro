@@ -9,7 +9,7 @@
 <div align="center">
   
   <!-- Resumo de Atividades -->
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MayssonFerro&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats-nine-weld-58.vercel.app&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub stats" />
   
   <!-- Linguagens Mais Utilizadas -->
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MayssonFerro&layout=compact&theme=tokyonight" alt="Top Langs" />
