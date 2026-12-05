@@ -58,6 +58,9 @@
 
 <!-- Redes Sociais -->
 <div align="center">
+  <a href="https://maysson-ferro-portfolio.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfólio-00FFCC?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfólio" />
+  </a>
   <a href="https://www.instagram.com/mayssonferro/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
